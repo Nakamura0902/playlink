@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * PLAYLINK デザイントークン（CLAUDE.md §8）
+ * ダークモード拡張可能な HSL チャンネル変数設計。
+ * ブランド: Primary Navy #072A5A / Deep Navy #031B3D / Accent Orange #FF6B00
+ */
+@layer base {
+  :root {
+    /* 日本語対応の視認性重視ゴシック体スタック（外部フォント依存なし） */
+    --font-sans:
+      "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", "Meiryo",
+      system-ui, sans-serif;
+    --font-mono: "SF Mono", "Roboto Mono", "Consolas", ui-monospace, monospace;
+
+    --background: 216 38% 97%; /* #F6F8FB */
+    --foreground: 214 68% 14%; /* #0B1F3A */
+
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 214 68% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 68% 14%;
+
+    --primary: 215 86% 19%; /* #072A5A Navy */
+    --primary-foreground: 0 0% 100%;
+    --primary-deep: 215 91% 13%; /* #031B3D */
+
+    --secondary: 216 33% 95%;
+    --secondary-foreground: 215 86% 19%;
+
+    --muted: 216 33% 95%;
+    --muted-foreground: 215 16% 47%; /* #64748B */
+
+    --accent: 25 100% 50%; /* #FF6B00 Orange (主要CTA/強調のみ) */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%; /* #DC2626 */
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 36%; /* #16A34A */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%; /* #F59E0B */
+    --warning-foreground: 214 68% 14%;
+
+    --info: 217 83% 53%; /* #2563EB */
+    --info-foreground: 0 0% 100%;
+
+    --border: 213 24% 89%; /* #DDE3EA */
+    --input: 213 24% 89%;
+    --ring: 215 86% 19%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 215 91% 8%;
+    --foreground: 216 33% 95%;
+
+    --card: 215 60% 12%;
+    --card-foreground: 216 33% 95%;
+
+    --popover: 215 60% 12%;
+    --popover-foreground: 216 33% 95%;
+
+    --primary: 25 100% 50%; /* ダークでは Orange を主役に */
+    --primary-foreground: 215 91% 8%;
+    --primary-deep: 215 91% 13%;
+
+    --secondary: 215 40% 18%;
+    --secondary-foreground: 216 33% 95%;
+
+    --muted: 215 40% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 25 100% 50%;
+    --accent-foreground: 215 91% 8%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 215 91% 8%;
+
+    --info: 217 83% 60%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 215 30% 24%;
+    --input: 215 30% 24%;
+    --ring: 25 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "palt";
+  }
+  /* 数値・得点・タイマー用の等幅表示 */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* 安全領域（モバイル下部ナビ・固定CTA用） */
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .h-safe-bottom {
+    height: calc(env(safe-area-inset-bottom) + 0px);
+  }
+}
