@@ -38,7 +38,7 @@ export function DisplayBoard({
   const sport = getSport(sportId);
 
   return (
-    <div className="flex min-h-dvh flex-col bg-[#031B3D] p-4 text-white sm:p-8">
+    <div className="flex min-h-dvh flex-col bg-[#141D28] p-4 text-white sm:p-8">
       {/* 大会名・会場名 */}
       <header className="flex items-center justify-between text-sm text-white/70">
         <span className="font-bold">

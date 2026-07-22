@@ -110,17 +110,28 @@ playlink/
 ## 8. UI・デザイン規約
 
 ### カラートークン（CSS変数 → Tailwind theme に反映。ダークモード拡張可能な設計）
-| 用途 | 値 |
-|---|---|
-| Primary Navy | `#072A5A` |
-| Deep Navy | `#031B3D` |
-| Accent Orange | `#FF6B00` |
-| Background | `#F6F8FB` |
-| Surface | `#FFFFFF` |
-| Border | `#DDE3EA` |
-| Text Primary | `#0B1F3A` |
-| Text Secondary | `#64748B` |
-| Success | `#16A34A` / Warning `#F59E0B` / Error `#DC2626` / Info `#2563EB` |
+
+> **2026-07-22 改訂**: 「よりシックな雰囲気に」との要望により**全体の彩度を落とした配色へ変更**。
+> 骨格（ネイビー基調＋単一アクセント）は維持し、鮮やかなオレンジ→くすませたテラコッタ、
+> 青みの白→ウォームなオフホワイトへ。**実体は `src/app/globals.css` の CSS変数が唯一の正**（下表は参考値）。
+
+| 用途 | 値（改訂後） | 旧値 |
+|---|---|---|
+| Primary Navy | `#12263F` | `#072A5A` |
+| Deep Navy | `#0E1A2A` | `#031B3D` |
+| Accent（テラコッタ） | `#C2693D` | `#FF6B00` |
+| Background | `#F6F5F3` | `#F6F8FB` |
+| Surface | `#FFFFFF` | `#FFFFFF` |
+| Border | `#E4E2DD` | `#DDE3EA` |
+| Text Primary | `#17212C` | `#0B1F3A` |
+| Text Secondary | `#726B65` | `#64748B` |
+| Success | `#4C765D` / Warning `#AA7F40` / Error `#AA4740` / Info `#4E6E97` | `#16A34A` / `#F59E0B` / `#DC2626` / `#2563EB` |
+
+### シック基調のための追加ルール（改訂で導入）
+- **角丸**: `--radius: 0.625rem`（やや締めて端正に）。
+- **影**: Tailwind の `boxShadow` を上書きし全体的に弱める（`tailwind.config.ts`）。構造は影ではなく**境界線と余白**で出す。
+- **競技カラー**（`config/sports`）も彩度を落とした系統に統一。カバーは不透明度 `0.08 → 0.2` の淡いウォッシュに留める。
+- 色数を主張させない。強調は**アクセント1色＋余白**で行う。
 
 ### ルール
 - 白背景基本 / ネイビーで信頼感 / **オレンジは主要CTA・強調要素のみ**。

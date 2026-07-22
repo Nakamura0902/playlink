@@ -35,7 +35,7 @@ export function ScoreboardBoard({
     <div
       className={cn(
         "grid grid-cols-[1fr_auto_1fr] items-stretch gap-2 rounded-2xl border",
-        dark ? "border-white/10 bg-[#031B3D] text-white" : "border-border bg-card",
+        dark ? "border-white/10 bg-[#141D28] text-white" : "border-border bg-card",
         className,
       )}
     >

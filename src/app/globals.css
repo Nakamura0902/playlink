@@ -15,85 +15,86 @@
       system-ui, sans-serif;
     --font-mono: "SF Mono", "Roboto Mono", "Consolas", ui-monospace, monospace;
 
-    --background: 216 38% 97%; /* #F6F8FB */
-    --foreground: 214 68% 14%; /* #0B1F3A */
+    /* シック基調: 彩度を抑え、青みの強い白 → 温かみのあるオフホワイトへ */
+    --background: 40 13% 96%; /* #F6F5F3 warm off-white */
+    --foreground: 211 32% 13%; /* #16202B ink（黒に寄せた濃紺） */
 
     --card: 0 0% 100%; /* #FFFFFF */
-    --card-foreground: 214 68% 14%;
+    --card-foreground: 211 32% 13%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 214 68% 14%;
+    --popover-foreground: 211 32% 13%;
 
-    --primary: 215 86% 19%; /* #072A5A Navy */
-    --primary-foreground: 0 0% 100%;
-    --primary-deep: 215 91% 13%; /* #031B3D */
+    --primary: 213 55% 16%; /* #12263F 深く落ち着いたネイビー */
+    --primary-foreground: 40 20% 97%;
+    --primary-deep: 213 50% 11%;
 
-    --secondary: 216 33% 95%;
-    --secondary-foreground: 215 86% 19%;
+    --secondary: 40 11% 93%;
+    --secondary-foreground: 213 55% 16%;
 
-    --muted: 216 33% 95%;
-    --muted-foreground: 215 16% 47%; /* #64748B */
+    --muted: 40 11% 93%;
+    --muted-foreground: 30 6% 42%; /* ニュートラル寄りのグレー */
 
-    --accent: 25 100% 50%; /* #FF6B00 Orange (主要CTA/強調のみ) */
-    --accent-foreground: 0 0% 100%;
+    --accent: 20 52% 50%; /* #C1683C 彩度を落としたテラコッタ（主要CTAのみ） */
+    --accent-foreground: 40 20% 97%;
 
-    --destructive: 0 72% 51%; /* #DC2626 */
-    --destructive-foreground: 0 0% 100%;
+    --destructive: 6 45% 46%;
+    --destructive-foreground: 40 20% 97%;
 
-    --success: 142 71% 36%; /* #16A34A */
-    --success-foreground: 0 0% 100%;
+    --success: 145 22% 38%; /* くすませたセージ */
+    --success-foreground: 40 20% 97%;
 
-    --warning: 38 92% 50%; /* #F59E0B */
-    --warning-foreground: 214 68% 14%;
+    --warning: 38 45% 46%; /* くすませたアンバー */
+    --warning-foreground: 40 20% 97%;
 
-    --info: 217 83% 53%; /* #2563EB */
-    --info-foreground: 0 0% 100%;
+    --info: 214 32% 45%;
+    --info-foreground: 40 20% 97%;
 
-    --border: 213 24% 89%; /* #DDE3EA */
-    --input: 213 24% 89%;
-    --ring: 215 86% 19%;
+    --border: 43 11% 88%;
+    --input: 43 11% 88%;
+    --ring: 213 40% 30%;
 
-    --radius: 0.75rem;
+    --radius: 0.625rem; /* 角丸をわずかに締めて端正な印象に */
   }
 
   .dark {
-    --background: 215 91% 8%;
-    --foreground: 216 33% 95%;
+    --background: 210 20% 9%;
+    --foreground: 40 12% 92%;
 
-    --card: 215 60% 12%;
-    --card-foreground: 216 33% 95%;
+    --card: 210 18% 13%;
+    --card-foreground: 40 12% 92%;
 
-    --popover: 215 60% 12%;
-    --popover-foreground: 216 33% 95%;
+    --popover: 210 18% 13%;
+    --popover-foreground: 40 12% 92%;
 
-    --primary: 25 100% 50%; /* ダークでは Orange を主役に */
-    --primary-foreground: 215 91% 8%;
-    --primary-deep: 215 91% 13%;
+    --primary: 20 45% 52%; /* ダークではテラコッタを主役に */
+    --primary-foreground: 210 20% 9%;
+    --primary-deep: 213 40% 12%;
 
-    --secondary: 215 40% 18%;
-    --secondary-foreground: 216 33% 95%;
+    --secondary: 210 14% 20%;
+    --secondary-foreground: 40 12% 92%;
 
-    --muted: 215 40% 18%;
-    --muted-foreground: 215 20% 65%;
+    --muted: 210 14% 20%;
+    --muted-foreground: 40 6% 62%;
 
-    --accent: 25 100% 50%;
-    --accent-foreground: 215 91% 8%;
+    --accent: 20 45% 52%;
+    --accent-foreground: 210 20% 9%;
 
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 0 0% 100%;
+    --destructive: 6 45% 50%;
+    --destructive-foreground: 40 12% 92%;
 
-    --success: 142 71% 40%;
-    --success-foreground: 0 0% 100%;
+    --success: 145 22% 45%;
+    --success-foreground: 40 12% 92%;
 
-    --warning: 38 92% 50%;
-    --warning-foreground: 215 91% 8%;
+    --warning: 38 45% 52%;
+    --warning-foreground: 210 20% 9%;
 
-    --info: 217 83% 60%;
-    --info-foreground: 0 0% 100%;
+    --info: 214 32% 55%;
+    --info-foreground: 40 12% 92%;
 
-    --border: 215 30% 24%;
-    --input: 215 30% 24%;
-    --ring: 25 100% 50%;
+    --border: 210 12% 24%;
+    --input: 210 12% 24%;
+    --ring: 20 45% 52%;
   }
 }
 

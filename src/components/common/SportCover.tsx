@@ -20,7 +20,8 @@ export function SportCover({
     <div
       className={cn("relative flex items-center justify-center overflow-hidden", className)}
       style={{
-        background: `linear-gradient(135deg, ${sport.accentColor}22 0%, ${sport.accentColor}55 100%)`,
+        // 淡いウォッシュに留めて、色数を主張させない（シック基調）
+        background: `linear-gradient(135deg, ${sport.accentColor}14 0%, ${sport.accentColor}33 100%)`,
       }}
       role="img"
       aria-label={sport.name}

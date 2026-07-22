@@ -78,6 +78,14 @@ const config: Config = {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
+      // シック基調: 影は控えめにして、境界線と余白で構造を出す
+      boxShadow: {
+        sm: "0 1px 2px 0 rgb(22 32 43 / 0.04)",
+        DEFAULT: "0 1px 3px 0 rgb(22 32 43 / 0.05)",
+        md: "0 2px 8px -2px rgb(22 32 43 / 0.07)",
+        lg: "0 8px 24px -10px rgb(22 32 43 / 0.10)",
+        xl: "0 16px 40px -16px rgb(22 32 43 / 0.12)",
+      },
       keyframes: {
         "accordion-down": {
           from: { height: "0" },

@@ -8,7 +8,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -bottom-24 -right-10 h-72 w-72 rounded-full bg-[#2563EB]/25 blur-3xl"
+        className="pointer-events-none absolute -bottom-24 -right-10 h-72 w-72 rounded-full bg-[#4A6B94]/25 blur-3xl"
         aria-hidden
       />
       <div className="relative w-full max-w-sm">{children}</div>
